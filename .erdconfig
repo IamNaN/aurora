@@ -1,0 +1,2 @@
+exclude: Photo,ActiveStorage::Blob,ActiveStorage::Attachment,ActiveStorage::VariantRecord,SolidCable::Message
+indirect: false

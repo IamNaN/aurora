@@ -1,0 +1,15 @@
+<div>
+  <%= form_tag "/sessions" do %>
+    <div>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="none" required />
+    </div>
+    <div>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="none" required />
+    </div>
+    <div>
+      <button type="submit">Sign in</button>
+    </div>
+  <% end %>
+</div>

@@ -1,0 +1,8 @@
+<ul>
+  <% if @membership.persisted? %>
+    <li class="mb-2">
+      <%= @membership.alias %>
+    </li>
+  <% end %>
+  <%= render partial: "conversations/membership", collection: @conversation.workspace.memberships %>
+</ul>
