@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "rails", "~> 8.0.2"
+gem "rails", "~> 8.1.0"
 gem "ancestry"
 gem "bcrypt", "~> 3.1.7"
 gem "image_processing", "~> 1.2"
